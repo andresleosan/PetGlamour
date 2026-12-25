@@ -161,10 +161,11 @@ details p{padding:0 2rem 1.3rem 0;max-width:60ch}
 .direccion{font:700 clamp(1.45rem,5.4vw,2.2rem)/1.2 var(--titulo);color:var(--morado);margin-top:1rem}
 dl{display:grid;gap:1rem;margin:1.6rem 0 1.8rem}
 dt{font-weight:600;color:var(--suave)}dd{margin:0;font-size:1.2rem;font-weight:600}
-.acciones{display:grid;gap:1.1rem;width:max-content;max-width:100%}
+.acciones{display:grid;justify-content:start;gap:1.1rem}
 .boton.claro{background:#fff;color:var(--morado);border:2px solid var(--morado);box-shadow:0 .35rem 0 var(--morado)}
 .mapa{position:relative;min-height:22rem;border-radius:2rem;overflow:hidden;background:var(--agua-claro)}
 .mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.mapa .boton{position:absolute;top:1rem;left:1rem;min-height:2.75rem;padding:.5rem 1.2rem;font-size:1rem}
 
 /* ---------- cierre ---------- */
 .cierre{position:relative;padding:clamp(6rem,13vw,10rem) 0 6.5rem;background:var(--morado);color:#fff}
@@ -348,7 +349,8 @@ dt{font-weight:600;color:var(--suave)}dd{margin:0;font-size:1.2rem;font-weight:6
     <a class="boton claro" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cra%2035a%20%2339a-13%2C%20El%20Salvador%2C%20Medell%C3%ADn" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#pin"/></svg>Abrir la ruta en el mapa</a>
    </div>
   </div>
-  <div class="mapa"><iframe title="Mapa de la Cra 35a # 39a-13, El Salvador, Medellín" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Cra%2035a%20%2339a-13%2C%20El%20Salvador%2C%20Medell%C3%ADn&amp;z=17&amp;output=embed"></iframe></div>
+  <!-- El mapa va por coordenadas (las que da Google para la dirección): con la dirección escrita, Google pone encima un cuadro que la repite. -->
+  <div class="mapa"><iframe title="Mapa de la Cra 35a # 39a-13, El Salvador, Medellín" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=6.236892,-75.561009&amp;z=17&amp;output=embed"></iframe><a class="boton" href="https://www.google.com/maps/search/?api=1&amp;query=Cra%2035a%20%2339a-13%2C%20El%20Salvador%2C%20Medell%C3%ADn" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#pin"/></svg>Abrir en Maps</a></div>
  </div>
 </section>
 </main>
