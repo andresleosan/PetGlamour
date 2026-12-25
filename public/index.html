@@ -140,6 +140,10 @@ legend,.campo span{display:block;margin-bottom:.55rem;font:700 1.0625rem/1.3 var
 .repisa img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:1.3rem 1.3rem 0 0;transition:scale .35s;transform-origin:50% 100%}
 .repisa a:hover img{scale:1.03}
 .repisa b{display:block;padding:.75rem .2rem 0;border-top:.7rem solid var(--cafe);font:700 1.0625rem/1.25 var(--titulo)}
+.mandos{display:flex;justify-content:center;gap:1rem;margin-top:.4rem}
+.mandos[hidden]{display:none}
+.mandos button{width:3.4rem;height:3.4rem;min-height:0;padding:0;cursor:pointer}
+.mandos svg{width:1.3rem;height:1.3rem;fill:none;stroke:currentColor;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
 .repisa span{padding-inline:.2rem;color:var(--agua-hondo);font-weight:600;text-decoration:underline;text-underline-offset:.25em}
 
 /* ---------- preguntas y cómo llegar ---------- */
@@ -156,11 +160,13 @@ details p{padding:0 2rem 1.3rem 0;max-width:60ch}
 .direccion{font:700 clamp(1.45rem,5.4vw,2.2rem)/1.2 var(--titulo);color:var(--morado);margin-top:1rem}
 dl{display:grid;gap:1rem;margin:1.6rem 0 1.8rem}
 dt{font-weight:600;color:var(--suave)}dd{margin:0;font-size:1.2rem;font-weight:600}
+.acciones{display:flex;flex-wrap:wrap;gap:1.1rem 1rem}
+.boton.claro{background:#fff;color:var(--morado);border:2px solid var(--morado);box-shadow:0 .35rem 0 var(--morado)}
 .mapa{position:relative;min-height:22rem;border-radius:2rem;overflow:hidden;background:var(--agua-claro)}
 .mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 
 /* ---------- cierre ---------- */
-.cierre{position:relative;padding:clamp(6rem,13vw,10rem) 0 2rem;background:var(--morado);color:#fff}
+.cierre{position:relative;padding:clamp(6rem,13vw,10rem) 0 6.5rem;background:var(--morado);color:#fff}
 .cierre .ola{top:-1px;bottom:auto;transform:scaleY(-1)}
 .cierre .caja{display:grid;gap:2.4rem;justify-items:center;text-align:center}
 .pregunta{font:400 clamp(3rem,13.5vw,6rem)/1 var(--rotulo);text-wrap:balance}
@@ -170,8 +176,7 @@ dt{font-weight:600;color:var(--suave)}dd{margin:0;font-size:1.2rem;font-weight:6
 .redes a{display:inline-block;padding:.7rem 0;font-weight:600;text-underline-offset:.3em}
 .credito{color:var(--lila);font-size:1rem}
 .cierre :focus-visible{outline-color:#fff}
-.flota{position:fixed;right:1rem;bottom:1.2rem;z-index:5;width:3.8rem;height:3.8rem;padding:0;font-size:1.5rem;opacity:0;visibility:hidden;translate:0 1rem;transition:opacity .2s,translate .2s,visibility .2s}
-.bajo .flota{opacity:1;visibility:visible;translate:0 0}
+.flota{position:fixed;right:1rem;bottom:1.2rem;z-index:5;width:3.8rem;height:3.8rem;padding:0;font-size:1.5rem;border:3px solid #fff}
 
 @media (max-width:24.5rem){.barra{gap:.6rem}.marca{font-size:1rem}.barra>.wa{padding-inline:.8rem;font-size:.875rem}}
 @media (max-width:21rem){.barra>.wa svg{display:none}}
@@ -187,6 +192,7 @@ dt{font-weight:600;color:var(--suave)}dd{margin:0;font-size:1.2rem;font-weight:6
  .cita .caja{grid-template-columns:1.15fr .85fr;gap:5rem}
  .chat{position:sticky;top:3rem}
  .tienda .cabeza{grid-template-columns:1fr auto;align-items:center}
+ .cierre{padding-bottom:2rem}
  .dudas .caja{grid-template-columns:.7fr 1.3fr;gap:4rem}
  .llegar .caja{grid-template-columns:.85fr 1.15fr;gap:4rem;align-items:stretch}
 }
@@ -306,13 +312,17 @@ dt{font-weight:600;color:var(--suave)}dd{margin:0;font-size:1.2rem;font-weight:6
   <li><a href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20%C2%BFTienen%20tapete%20para%20lamer%3F%20%C2%BFQu%C3%A9%20precio%20tienen%3F" target="_blank" rel="noopener"><img src="img/tapete.webp" width="460" height="460" loading="lazy" alt="Tapete para lamer"><b>Tapete para lamer</b><span>Preguntar</span></a></li>
   <li><a href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20%C2%BFTienen%20corta%C3%BA%C3%B1as%3F%20%C2%BFQu%C3%A9%20precio%20tienen%3F" target="_blank" rel="noopener"><img src="img/cortaunas.webp" width="460" height="460" loading="lazy" alt="Cortaúñas"><b>Cortaúñas</b><span>Preguntar</span></a></li>
  </ul>
+ <div class="mandos" hidden>
+  <button class="boton" type="button" aria-label="Ver los productos anteriores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button>
+  <button class="boton" type="button" aria-label="Ver los productos siguientes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
+ </div>
 </section>
 
 <section class="dudas">
  <div class="caja">
   <h2>Antes de escribirnos</h2>
   <div>
-   <details open><summary>¿Atienden gatos?</summary><p>Sí. Bibi atiende perros y gatos.</p></details>
+   <details><summary>¿Atienden gatos?</summary><p>Sí. Bibi atiende perros y gatos.</p></details>
    <details><summary>¿Cómo pido una cita?</summary><p>Por WhatsApp, al 323 805 2522. Dinos la raza, el tamaño y qué necesita, y Bibi te dice qué día tiene.</p></details>
    <details><summary>¿Cuánto cuesta?</summary><p>El baño cuesta $60.000. Para cortes y baños especiales el precio depende de la raza y el tamaño: escríbenos y te lo decimos.</p></details>
    <details><summary>¿El domicilio tiene costo?</summary><p>No, el domicilio es gratis. Escríbenos qué necesitas y tu dirección.</p></details>
@@ -325,8 +335,11 @@ dt{font-weight:600;color:var(--suave)}dd{margin:0;font-size:1.2rem;font-weight:6
   <div>
    <h2>Cómo llegar</h2>
    <p class="direccion">Cra 35a # 39a-13<br>El Salvador, Medellín</p>
-   <dl><div><dt>Horario</dt><dd>Por confirmar</dd></div><div><dt>WhatsApp</dt><dd>323 805 2522</dd></div></dl>
-   <a class="boton" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cra%2035a%20%2339a-13%2C%20El%20Salvador%2C%20Medell%C3%ADn" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#pin"/></svg>Abrir la ruta en el mapa</a>
+   <dl><div><dt>Horario</dt><dd>Por confirmar</dd></div></dl>
+   <div class="acciones">
+    <a class="boton" href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20Quiero%20hacerles%20una%20pregunta." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Escribir al 323 805 2522</a>
+    <a class="boton claro" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cra%2035a%20%2339a-13%2C%20El%20Salvador%2C%20Medell%C3%ADn" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#pin"/></svg>Abrir la ruta en el mapa</a>
+   </div>
   </div>
   <div class="mapa"><iframe title="Mapa de la Cra 35a # 39a-13, El Salvador, Medellín" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Cra%2035a%20%2339a-13%2C%20El%20Salvador%2C%20Medell%C3%ADn&amp;z=17&amp;output=embed"></iframe></div>
  </div>
@@ -360,9 +373,35 @@ cita.addEventListener('input',armar)
 cita.addEventListener('submit',e=>{e.preventDefault();enviar.click()})
 armar()
 
-// el botón flotante sale cuando no hay otro botón de cita a la vista
-const vistos=new Set,ojo=new IntersectionObserver(es=>{es.forEach(e=>vistos[e.isIntersecting?'add':'delete'](e.target));document.body.classList.toggle('bajo',!vistos.size)})
-;['#pedir','.tablero','#cita','.cierre'].forEach(s=>ojo.observe(document.querySelector(s)))
+// La repisa avanza sola y da la vuelta: al llegar al final, el primer producto pasa a la cola.
+// Se detiene mientras alguien la mira con el cursor o la toca, si no está en pantalla, o si el equipo pide menos movimiento.
+const repisa=document.querySelector('.repisa'),mandos=document.querySelector('.mandos'),[atras,adelante]=mandos.children
+let destino=0,pendientes=0,ocupada=false,reloj,pausa=0,enPantalla=false
+const descansar=()=>{pausa=Date.now()+6000}
+const mover=s=>{
+ pendientes=Math.max(-4,Math.min(4,pendientes+s))      // los toques rápidos se suman y se mueven juntos
+ if(ocupada||!pendientes)return
+ const n=pendientes,w=repisa.children[1].offsetLeft-repisa.children[0].offsetLeft
+ let x=repisa.scrollLeft
+ while(x+n*w>repisa.scrollWidth-repisa.clientWidth){repisa.append(repisa.firstElementChild);x-=w}
+ while(x+n*w<0){repisa.prepend(repisa.lastElementChild);x+=w}
+ repisa.scrollLeft=x
+ pendientes=0;ocupada=true;destino=x+n*w
+ repisa.scrollTo({left:destino,behavior:'smooth'})
+ reloj=setTimeout(llego,1200)
+}
+const llego=()=>{clearTimeout(reloj);ocupada=false;mover(0)}
+repisa.addEventListener('scrollend',()=>{if(ocupada&&Math.abs(repisa.scrollLeft-destino)<2)llego()})
+mandos.hidden=false
+repisa.style.scrollbarWidth='none'
+atras.addEventListener('click',()=>{descansar();mover(-1)})
+adelante.addEventListener('click',()=>{descansar();mover(1)})
+;['pointerdown','wheel','touchmove','keydown'].forEach(e=>repisa.addEventListener(e,descansar,{passive:true}))
+new IntersectionObserver(([e])=>{enPantalla=e.isIntersecting},{threshold:.4}).observe(repisa)
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{
+ const mirando=matchMedia('(hover:hover)').matches&&repisa.matches(':hover')
+ if(enPantalla&&!mirando&&!repisa.contains(document.activeElement)&&!document.hidden&&Date.now()>pausa)mover(1)
+},3000)
 </script>
 </body>
 </html>
