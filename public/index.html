@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pet Glamour · Peluquería y tienda de mascotas en El Salvador, Medellín</title>
+<meta name="description" content="Baños, cortes y tienda para perros y gatos en el barrio El Salvador, Medellín. Domicilio gratis. Pide tu cita por WhatsApp al 323 805 2522.">
+<meta name="robots" content="noindex"><!-- demo: quitar esta línea cuando Bibi apruebe la página, para que salga en Google -->
+<meta name="theme-color" content="#1a9c90">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pet Glamour · Peluquería y tienda de mascotas">
+<meta property="og:description" content="Baños, cortes y tienda para perros y gatos en El Salvador, Medellín. Domicilio gratis.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/Lobster.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Lobster;src:url(fonts/Lobster.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Montserrat;src:url(fonts/Montserrat.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Figtree;src:url(fonts/Figtree.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@property --x{syntax:"<percentage>";inherits:true;initial-value:46%}
+:root{
+ --agua:#1a9c90;--agua-hondo:#0e6b62;--agua-claro:#e6f5f2;--morado:#5b2a86;--morado-hondo:#3a1759;--lila:#d9c7ea;
+ --tinta:#24103a;--suave:#5a4a68;--cafe:#8a5a32;--papel:#fff;
+ --titulo:Montserrat,"Trebuchet MS",sans-serif;--rotulo:Lobster,"Brush Script MT",cursive;
+ --lado:clamp(1.25rem,5vw,4.5rem);--ancho:72rem;--borde:max(var(--lado),calc((100vw - var(--ancho))/2 + var(--lado)));--aire:clamp(4rem,9vw,7rem)
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:1rem;-webkit-text-size-adjust:100%}
+body{font:400 1.0625rem/1.55 Figtree,"Segoe UI",sans-serif;color:var(--tinta);background:var(--papel);overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h2{font:700 clamp(1.9rem,5.2vw,3rem)/1.08 var(--titulo);letter-spacing:-.02em;text-wrap:balance}
+p{text-wrap:pretty}
+:focus-visible{outline:3px solid var(--morado);outline-offset:3px;border-radius:.4rem}
+.caja{max-width:var(--ancho);margin-inline:auto;padding-inline:var(--lado)}
+.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.ico{width:1.35em;height:1.35em;fill:currentColor;flex:none}
+
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:.7rem;min-height:3.6rem;padding:.8rem 1.6rem;border:0;border-radius:999px;background:var(--morado);color:#fff;font:700 1.0625rem/1.2 var(--titulo);text-decoration:none;box-shadow:0 .35rem 0 var(--morado-hondo);transition:transform .15s,box-shadow .15s}
+.boton:hover{transform:translateY(.12rem);box-shadow:0 .23rem 0 var(--morado-hondo)}
+.boton:active{transform:translateY(.35rem);box-shadow:0 0 0 var(--morado-hondo)}
+
+/* ---------- portada: la tarjeta de Pet Glamour hecha página ---------- */
+.tapa{position:relative;background:var(--agua);color:var(--tinta);overflow:hidden;isolation:isolate}
+.tapa::before{content:"";position:absolute;inset:0;z-index:-2;opacity:.1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='190' height='190' fill='%23fff'%3E%3Cg id='h'%3E%3Cellipse cx='38' cy='52' rx='10' ry='8'/%3E%3Cellipse cx='24' cy='41' rx='4' ry='6' transform='rotate(-25 24 41)'/%3E%3Cellipse cx='33' cy='34' rx='4' ry='6.4'/%3E%3Cellipse cx='43' cy='34' rx='4' ry='6.4'/%3E%3Cellipse cx='52' cy='41' rx='4' ry='6' transform='rotate(25 52 41)'/%3E%3C/g%3E%3Cpath d='M133 58c-14-9-17-18-11-23 5-4 10 0 11 4 1-4 7-8 12-4 6 5 2 14-12 23z'/%3E%3Cuse href='%23h' transform='translate(96 92) rotate(18 38 44)'/%3E%3Cpath d='M42 152c-11-7-14-14-9-18 4-3 8 0 9 3 1-3 5-6 9-3 5 4 2 11-9 18z'/%3E%3C/svg%3E")}
+.esquina{position:absolute;z-index:-1;top:0;right:0;width:clamp(11rem,36vw,32rem);fill:var(--morado)}
+.barra{display:flex;align-items:center;gap:1rem;padding-block:1rem}
+.marca{display:flex;align-items:center;gap:.6rem;font:700 1.2rem/1 var(--titulo);color:#fff;text-decoration:none;white-space:nowrap;margin-right:auto}
+.marca svg{flex:none;width:2.9rem;height:2.9rem;padding:.35rem;border-radius:50%;background:#fff}
+.barra nav{display:none}
+.barra nav a{padding:.7rem .1rem;font-weight:600;line-height:1.25;text-decoration:none;color:var(--morado)}
+.barra nav a:hover{text-decoration:underline;text-underline-offset:.35em;text-decoration-thickness:2px}
+.barra>.wa{display:inline-flex;align-items:center;gap:.5rem;min-height:2.75rem;padding:.4rem 1rem;border-radius:999px;background:#fff;color:var(--morado);font:700 .95rem/1 var(--titulo);text-decoration:none}
+.hero{display:grid;gap:2.75rem;padding-block:1.4rem clamp(5.5rem,13vw,9rem)}
+.cinta{width:max-content;margin-left:calc(-1*var(--lado));padding:.6rem 1.3rem .6rem var(--lado);border-radius:0 999px 999px 0;background:var(--morado);color:#fff;font:700 clamp(.8rem,3.45vw,1.05rem)/1.2 var(--titulo);text-transform:uppercase;white-space:nowrap}
+h1{margin:1.4rem 0 1rem;font:400 clamp(3.3rem,16.2vw,6.7rem)/.94 var(--rotulo);color:#fff;text-wrap:balance}
+.lema{max-width:33ch;font-size:1.2rem;font-weight:600;line-height:1.45}
+.hero .boton{margin:1.6rem 0 1rem}
+.sitio{display:flex;align-items:center;gap:.5rem;min-height:2.75rem;font-weight:600;text-underline-offset:.3em;width:max-content;max-width:100%}
+
+/* el espejo de camerino: antes y después */
+.espejo{position:relative;width:min(80vw,25rem);margin:1.6rem auto 0}
+.luna{position:relative}
+.vidrio{--x:46%;position:relative;aspect-ratio:636/700;overflow:hidden;border-radius:50% 50% 3% 3%/45.4% 45.4% 2.7% 2.7%;background:#c9c7c0;animation:peinar 1.7s cubic-bezier(.3,.05,.15,1) .55s both}
+@keyframes peinar{from{--x:97%}to{--x:46%}}
+.vidrio img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;user-select:none;pointer-events:none}
+.vidrio .antes{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.marco{position:absolute;inset:-6.4% -6.6% -5.6%;width:113.2%;max-width:none;height:112%;pointer-events:none;overflow:visible}
+.foco{animation:foco 2.6s ease-in-out .3s 2 both}
+.foco.b{animation-delay:.6s}
+@keyframes foco{50%{opacity:.45}}
+.peine{position:absolute;top:0;bottom:0;left:var(--x);width:0;pointer-events:none}
+.peine svg{position:absolute;top:50%;left:0;height:46%;width:auto;max-width:none;transform:translate(-72%,-50%) rotate(4deg);filter:drop-shadow(0 .25rem .35rem rgb(36 16 58/.35))}
+.peine::before{content:"";position:absolute;inset:0 auto 0 -1.5px;width:3px;background:#fff}
+.rotulo{position:absolute;bottom:4.5%;padding:.35rem .8rem;border-radius:999px;font:700 .875rem/1.2 var(--titulo)}
+.rotulo.a{left:5%;background:#fff}.rotulo.d{right:5%;background:var(--morado);color:#fff}
+.vidrio input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.vidrio:has(input:focus-visible)+.marco{outline:3px solid #fff;outline-offset:6px;border-radius:3rem}
+.espejo figcaption{margin-top:2.3rem;text-align:center;font-weight:600}
+.ola{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:clamp(2.6rem,7vw,6rem);max-width:none;fill:var(--papel)}
+
+/* ---------- servicios ---------- */
+.servicios{padding-block:var(--aire) clamp(3rem,7vw,5rem)}
+.servicios .intro{max-width:44ch;margin-top:.9rem;color:var(--suave)}
+.tablero{margin-top:2.2rem;padding:clamp(.6rem,2vw,1.4rem) clamp(1.1rem,4vw,3rem);border-radius:2rem;background:var(--morado);color:#fff;list-style:none}
+.tablero li+li{border-top:2px dotted rgb(217 199 234/.45)}
+.tablero a{display:grid;grid-template-columns:1fr auto;align-items:center;gap:.15rem 1rem;padding:1.15rem 0;text-decoration:none}
+.tablero b{font:700 clamp(1.2rem,3.6vw,1.5rem)/1.2 var(--titulo)}
+.tablero small{grid-column:1;font-size:1rem;line-height:1.4;color:var(--lila)}
+.tablero strong{grid-row:1/span 2;grid-column:2;display:inline-flex;align-items:center;gap:.5rem;min-height:2.75rem;padding:.3rem 1rem;border-radius:999px;border:2px solid var(--lila);font:700 1rem/1 var(--titulo);transition:background .2s,color .2s}
+.tablero .precio strong{background:#fff;border-color:#fff;color:var(--morado);font-size:1.25rem}
+.tablero a:hover strong{background:var(--agua-claro);border-color:var(--agua-claro);color:var(--morado)}
+.tablero :focus-visible{outline-color:#fff}
+.nota{margin-top:1.2rem;color:var(--suave)}
+.huellas{display:flex;justify-content:space-between;width:min(26rem,100% - 2*var(--lado));margin:clamp(3rem,7vw,5rem) auto 0;fill:var(--cafe)}
+.huellas svg{width:1.5rem}
+.huellas svg:nth-child(even){transform:translateY(.7rem)}
+
+/* ---------- cita ---------- */
+.cita{background:var(--agua-claro);padding-block:var(--aire)}
+.cita .caja{display:grid;gap:2.5rem}
+.cita .intro{margin-top:.9rem;max-width:42ch;color:var(--suave)}
+fieldset{border:0;padding:0;margin-top:1.4rem}
+legend,.campo span{display:block;margin-bottom:.55rem;font:700 1.0625rem/1.3 var(--titulo)}
+.campo{display:block;margin-top:1.8rem}
+.campo input{width:100%;max-width:24rem;min-height:3.2rem;padding:.6rem 1.1rem;border:2px solid var(--agua);border-radius:1rem;background:#fff;color:inherit;font:inherit}
+.campo input::placeholder{color:#74667f}
+.fichas{display:flex;flex-wrap:wrap;gap:.55rem}
+.fichas label{position:relative;cursor:pointer}
+.fichas input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.fichas span{display:block;min-height:2.9rem;padding:.7rem 1.15rem;border:2px solid var(--agua);border-radius:999px;background:#fff;font-weight:600;line-height:1.25;transition:background .15s,color .15s}
+.fichas input:hover+span{background:#cdebe6}
+.fichas input:checked+span{background:var(--morado);border-color:var(--morado);color:#fff}
+.fichas input:focus-visible+span{outline:3px solid var(--tinta);outline-offset:2px}
+.chat{align-self:start;overflow:hidden;border-radius:1.7rem;background:#fff;box-shadow:0 1.2rem 2.6rem -1.2rem rgb(14 107 98/.45)}
+.chat header{display:flex;align-items:center;gap:.75rem;padding:.9rem 1.2rem;background:var(--agua-hondo);color:#fff;font:700 1.0625rem/1.2 var(--titulo)}
+.chat header svg{width:2.6rem;height:2.6rem;padding:.3rem;border-radius:50%;background:#fff}
+.hilo{padding:1.6rem 1.2rem 1.8rem;background:#f3ece2}
+.burbuja{position:relative;margin-left:auto;width:fit-content;max-width:94%;padding:.8rem 1rem;border-radius:1.1rem 1.1rem .2rem 1.1rem;background:#d9fdd3;font-size:1.0625rem}
+.chat .boton{display:flex;margin:1.2rem 1.2rem 1.6rem}
+
+/* ---------- tienda: toldo y repisa ---------- */
+.tienda{padding-bottom:var(--aire)}
+.toldo{display:block;width:100%;height:4.6rem;max-width:none;filter:drop-shadow(0 .35rem .3rem rgb(36 16 58/.16))}
+.tienda .cabeza{display:grid;gap:1.6rem;padding-top:clamp(2.4rem,6vw,4.4rem)}
+.gratis{justify-self:start;padding:1rem 1.5rem 1.1rem;border-radius:1rem;background:var(--morado);color:#fff;font:400 clamp(2rem,8vw,3rem)/1 var(--rotulo);rotate:-3deg}
+.pasillos{display:flex;flex-wrap:wrap;gap:0 1.6rem;margin-top:.7rem;padding:0;list-style:none;font:700 clamp(1.2rem,4.4vw,1.6rem)/1.5 var(--titulo);color:var(--agua-hondo)}
+.pasillos a{display:inline-block;padding-block:.5rem;text-decoration-thickness:2px;text-underline-offset:.28em}
+.pasillos a:hover{color:var(--morado)}
+.repisa{display:flex;gap:1rem;margin-top:2.2rem;padding:.3rem var(--borde) 1.4rem;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-inline:var(--borde);list-style:none;scrollbar-color:var(--agua) var(--agua-claro)}
+.repisa li{flex:0 0 min(62vw,15.5rem);scroll-snap-align:start}
+.repisa a{display:block;text-decoration:none}
+.repisa img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:1.3rem 1.3rem 0 0;transition:scale .35s;transform-origin:50% 100%}
+.repisa a:hover img{scale:1.03}
+.repisa b{display:block;padding:.75rem .2rem 0;border-top:.7rem solid var(--cafe);font:700 1.0625rem/1.25 var(--titulo)}
+.repisa span{padding-inline:.2rem;color:var(--agua-hondo);font-weight:600;text-decoration:underline;text-underline-offset:.25em}
+
+/* ---------- preguntas y cómo llegar ---------- */
+.dudas{background:var(--agua-claro);padding-block:var(--aire)}
+.dudas .caja{display:grid;gap:1.8rem}
+details{border-bottom:2px solid #b5ddd6}
+summary{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:3.6rem;padding:1rem 0;cursor:pointer;font:700 1.2rem/1.3 var(--titulo);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:.7rem;height:.7rem;border:solid var(--morado);border-width:0 3px 3px 0;rotate:45deg;translate:0 -.15rem;transition:rotate .2s}
+[open]>summary::after{rotate:225deg;translate:0 .15rem}
+details p{padding:0 2rem 1.3rem 0;max-width:60ch}
+.llegar{padding-block:var(--aire)}
+.llegar .caja{display:grid;gap:2rem}
+.direccion{font:700 clamp(1.45rem,5.4vw,2.2rem)/1.2 var(--titulo);color:var(--morado);margin-top:1rem}
+dl{display:grid;gap:1rem;margin:1.6rem 0 1.8rem}
+dt{font-weight:600;color:var(--suave)}dd{margin:0;font-size:1.2rem;font-weight:600}
+.mapa{position:relative;min-height:22rem;border-radius:2rem;overflow:hidden;background:var(--agua-claro)}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+/* ---------- cierre ---------- */
+.cierre{position:relative;padding:clamp(6rem,13vw,10rem) 0 2rem;background:var(--morado);color:#fff}
+.cierre .ola{top:-1px;bottom:auto;transform:scaleY(-1)}
+.cierre .caja{display:grid;gap:2.4rem;justify-items:center;text-align:center}
+.pregunta{font:400 clamp(3rem,13.5vw,6rem)/1 var(--rotulo);text-wrap:balance}
+.cierre .boton{background:#fff;color:var(--morado);box-shadow:0 .35rem 0 var(--morado-hondo)}
+.sello{width:9.5rem;height:9.5rem;padding:1rem;border-radius:50%;background:#fff}
+.redes{display:flex;flex-wrap:wrap;justify-content:center;gap:.2rem 1.6rem}
+.redes a{display:inline-block;padding:.7rem 0;font-weight:600;text-underline-offset:.3em}
+.credito{color:var(--lila);font-size:1rem}
+.cierre :focus-visible{outline-color:#fff}
+.flota{position:fixed;right:1rem;bottom:1.2rem;z-index:5;width:3.8rem;height:3.8rem;padding:0;font-size:1.5rem;opacity:0;visibility:hidden;translate:0 1rem;transition:opacity .2s,translate .2s,visibility .2s}
+.bajo .flota{opacity:1;visibility:visible;translate:0 0}
+
+@media (max-width:24.5rem){.barra{gap:.6rem}.marca{font-size:1rem}.barra>.wa{padding-inline:.8rem;font-size:.875rem}}
+@media (max-width:21rem){.barra>.wa svg{display:none}}
+@media (min-width:58rem){
+ .barra nav{display:flex;gap:1.5rem;padding-inline:1.4rem;border-radius:999px;background:#fff}
+ .hero{grid-template-columns:1.12fr .88fr;align-items:center;gap:3rem;padding-top:1rem}
+ h1{font-size:clamp(4.2rem,7.1vw,6.4rem)}
+ .espejo{width:min(100%,25.5rem);margin-top:2rem}
+ .cinta{margin-left:calc(-1*var(--borde));padding-left:var(--borde)}
+ .servicios>.caja{display:grid;grid-template-columns:.72fr 1.28fr;gap:4rem;align-items:start}
+ .servicios .lado{position:sticky;top:3rem}
+ .tablero{margin-top:0}
+ .cita .caja{grid-template-columns:1.15fr .85fr;gap:5rem}
+ .chat{position:sticky;top:3rem}
+ .tienda .cabeza{grid-template-columns:1fr auto;align-items:center}
+ .dudas .caja{grid-template-columns:.7fr 1.3fr;gap:4rem}
+ .llegar .caja{grid-template-columns:.85fr 1.15fr;gap:4rem;align-items:stretch}
+}
+@supports (animation-timeline:view()){
+ @media (prefers-reduced-motion:no-preference){
+  .huellas svg{animation:huella linear both;animation-timeline:view();animation-range:entry calc(var(--i)*7%) entry calc(var(--i)*7% + 60%)}
+  @keyframes huella{from{opacity:0;scale:.3}}
+  .tablero li,.repisa li,.chat{animation:sube linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+  @keyframes sube{from{translate:0 1.6rem}}
+ }
+}
+@media (prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg class="oculto" aria-hidden="true">
+ <symbol id="dibujo" viewBox="118 165 700 660"><path id="linea" fill="#8a5a32" fill-rule="evenodd" d="M580.7 801.5C568.5 800.2 560.5 797.8 547.1 791.6C534.3 785.7 531.4 785.3 520.7 788.3C492.6 796.1 474.6 792.3 474.1 778.3C473.7 768.9 479.1 764.3 492.2 763.1C507.2 761.8 508.6 760.0 507.5 743.8C505.7 718.6 509.5 704.9 522.1 691.8C534.8 678.6 550.3 672.0 573.1 670.2C603.9 667.7 630.0 676.3 650.2 695.7C661.7 706.7 666.9 705.6 665.8 692.5C664.0 668.8 650.4 648.7 627.5 635.5C606.5 623.4 593.9 619.8 565.8 617.8C559.1 617.4 550.7 616.7 547.3 616.3C543.8 615.9 537.9 615.6 533.3 615.5C516.8 615.2 500.8 613.0 489.3 609.3C460.1 599.8 440.6 586.6 434.3 572.0C432.7 568.3 429.5 557.1 429.0 553.5C427.6 543.5 434.8 534.1 449.7 526.7C460.2 521.4 466.2 515.6 470.5 506.8C474.8 498.0 474.3 492.0 468.8 486.6C461.5 479.7 459.2 477.2 454.5 470.8C444.7 457.7 438.0 452.0 423.5 444.8C412.6 439.3 408.6 436.0 403.2 428.3C398.9 422.2 395.2 420.9 389.1 423.4C381.4 426.5 369.4 438.9 358.6 455.0C334.4 490.8 321.7 538.6 320.0 600.1C319.8 606.0 319.5 613.3 319.3 616.3C319.0 620.7 319.0 622.9 319.3 626.8C319.6 629.6 319.9 639.7 320.0 649.3C320.2 659.0 320.5 667.8 320.6 669.0C321.3 673.5 322.4 682.9 323.5 695.3C324.8 709.3 325.1 711.7 326.8 721.0C328.5 730.3 329.2 735.4 330.3 747.7C331.6 761.7 332.0 764.0 334.1 770.0C339.3 785.4 330.7 795.2 313.3 793.8C282.7 791.4 266.7 762.0 292.1 754.8C301.5 752.1 301.9 749.8 297.8 727.1C296.0 717.2 295.7 714.5 294.2 698.2C293.5 691.2 292.6 682.6 292.1 679.2C291.4 673.4 291.3 671.3 291.0 655.2C290.8 645.4 290.5 635.9 290.4 634.0C289.9 629.5 289.9 614.3 290.3 609.3C290.5 607.2 290.8 600.4 291.0 594.2C291.8 564.9 294.1 545.8 299.7 521.2C303.6 504.1 306.9 493.0 311.7 481.4C321.2 458.3 328.0 445.9 340.6 429.0C343.6 424.9 361.4 406.7 366.3 402.5C373.1 396.8 378.2 394.7 392.7 391.4C410.0 387.4 414.2 387.7 420.5 393.6C423.8 396.8 425.2 399.4 427.8 406.8C430.3 414.0 431.4 415.2 439.8 419.6C454.9 427.5 466.3 437.3 477.3 451.8C482.4 458.5 484.1 460.3 489.5 464.3C500.7 472.8 503.8 478.5 503.8 490.8C503.7 515.3 492.3 535.0 469.8 549.8C462.8 554.3 461.4 557.0 463.5 561.4C467.2 569.2 491.4 580.8 510.7 584.0C529.4 587.0 532.1 585.8 535.5 572.9C536.4 569.7 538.0 564.8 539.1 562.0C547.3 541.1 549.7 523.3 547.0 503.0C545.4 490.7 543.6 484.1 535.3 461.2C522.1 424.9 519.9 404.4 527.7 391.3C534.5 379.7 548.3 375.6 567.1 379.5C573.3 380.8 575.5 381.7 587.0 387.3C613.4 400.3 625.9 400.0 651.2 386.0C660.5 380.8 661.1 375.3 653.5 364.0C651.8 361.5 649.3 357.8 647.9 355.7C637.0 339.7 635.3 326.3 640.8 302.3C644.9 285.1 641.5 276.9 617.6 245.2C599.7 221.5 577.6 209.2 548.8 207.0C538.5 206.2 515.4 209.1 510.3 211.9C505.3 214.6 504.2 217.9 506.0 224.9C507.9 231.7 507.4 236.3 504.1 242.9C500.8 249.7 498.4 252.2 485.3 262.3C476.6 269.2 474.6 279.8 479.5 294.5C484.3 309.1 491.4 313.4 504.1 309.5C520.8 304.2 534.1 288.7 539.8 267.8C543.2 255.7 551.5 250.7 560.9 255.3C580.6 265.0 559.7 312.5 527.5 331.3C512.3 340.2 494.0 343.1 480.3 338.8C456.7 331.4 440.7 290.3 449.9 260.9C452.2 253.5 457.6 246.7 467.8 238.2C475.5 231.8 477.1 228.3 473.5 226.4C466.3 222.5 429.2 243.9 403.3 267.0C401.2 268.9 397.6 272.0 395.2 274.0C360.9 302.0 319.2 354.3 296.6 397.6C295.3 400.1 292.6 405.1 290.7 408.7C286.1 417.2 282.5 424.7 280.0 431.0C278.9 433.8 276.3 440.0 274.3 444.7C263.1 471.2 255.0 497.4 251.0 520.8C250.2 525.0 248.9 532.2 248.0 536.8C244.7 553.5 244.4 556.3 242.7 578.8C242.5 581.2 242.2 587.9 242.0 593.7C241.8 599.4 241.5 606.4 241.3 609.2C240.9 615.6 240.9 625.0 241.3 632.2C241.5 635.3 241.8 642.5 242.0 648.2C242.2 653.9 242.6 660.1 242.8 662.2C243.1 664.2 243.5 670.9 243.8 677.0C244.1 683.1 244.6 691.8 244.9 696.2C246.2 716.0 244.4 728.9 239.8 733.3C233.9 738.9 227.5 738.7 218.9 732.6C214.2 729.3 211.3 727.9 204.0 725.4C192.4 721.5 189.0 719.6 183.5 714.2C160.8 691.4 141.2 649.6 136.5 613.9C134.3 597.3 139.2 588.1 150.3 588.2C159.5 588.2 163.0 592.6 165.4 607.1C169.6 632.7 175.0 648.5 186.5 668.5C198.0 688.6 206.5 697.0 211.9 693.7C214.9 691.9 215.5 683.7 213.9 668.5C213.3 662.9 212.9 657.2 212.7 649.2C212.5 642.9 212.2 634.0 212.0 629.3C211.6 622.6 211.6 618.8 212.0 612.1C212.2 607.4 212.5 598.9 212.7 593.2C213.5 566.0 215.3 548.6 219.7 527.2C220.2 524.4 221.1 519.5 221.7 516.2C224.2 501.2 229.0 482.4 233.8 468.8C234.9 465.9 236.8 460.2 238.2 456.3C241.5 446.7 242.6 443.6 246.6 434.3C248.4 430.0 251.0 423.8 252.3 420.5C256.2 411.0 260.3 402.3 264.8 394.3C266.0 392.0 269.2 386.2 271.7 381.3C294.1 337.9 339.1 282.2 377.5 250.3C381.2 247.3 385.9 243.3 387.9 241.5C403.0 227.9 423.4 214.1 442.2 204.7C456.0 197.8 459.1 196.8 472.2 194.3C481.6 192.6 483.5 191.9 489.2 188.5C499.2 182.5 508.8 180.2 534.4 177.5C549.0 176.0 569.1 178.8 584.7 184.6C614.2 195.6 631.6 211.3 657.9 250.7C671.7 271.4 674.9 287.3 669.7 309.5C667.6 318.5 667.2 324.0 668.2 328.9C669.2 334.0 670.3 335.9 680.0 350.0C692.7 368.4 692.7 391.6 679.9 403.2C675.9 406.8 662.8 414.0 649.8 419.7C629.6 428.5 607.8 428.7 587.2 420.1C586.1 419.7 581.1 417.3 576.2 415.0C562.1 408.3 558.7 407.6 555.5 410.8C552.1 414.2 553.9 425.2 561.2 445.8C573.1 479.6 575.1 487.1 576.5 501.3C577.2 508.2 577.2 525.6 576.5 533.3C575.3 547.9 574.1 552.5 567.9 569.6C562.2 584.9 563.8 587.9 578.1 589.2C603.2 591.3 623.8 598.2 646.4 612.2C663.0 622.5 680.3 641.8 687.2 657.8C693.9 673.3 695.5 683.2 696.0 711.7C696.2 726.5 696.2 726.3 698.3 728.1C703.0 732.0 721.3 728.2 731.9 721.0C742.4 714.0 747.5 705.5 749.7 691.3C750.9 683.4 751.3 681.7 752.8 677.7C755.6 670.2 755.5 666.3 752.3 656.3C749.2 647.0 746.0 642.0 737.9 633.8C734.4 630.3 729.8 625.7 727.6 623.5C721.4 617.0 714.8 612.2 703.3 605.7C678.7 591.6 670.7 581.0 668.6 559.4C666.1 533.6 688.6 505.4 705.4 513.2C715.3 517.9 715.9 528.6 706.8 538.4C693.7 552.3 696.0 568.3 712.2 576.1C714.9 577.4 716.9 577.8 723.4 578.6C730.4 579.5 734.6 582.3 745.9 593.5C781.8 629.5 793.7 669.9 778.6 704.9C777.7 707.1 775.9 711.4 774.6 714.5C766.6 734.2 747.2 750.5 724.9 756.4C715.4 758.8 699.6 760.3 689.7 759.7C679.3 759.1 678.3 759.6 673.0 766.5C654.1 791.7 617.8 805.4 580.7 801.5ZM602.2 772.2C625.6 769.7 645.2 758.5 649.9 744.9C652.3 737.9 651.2 735.2 644.2 730.2C641.8 728.6 639.0 726.1 634.5 721.5C617.0 703.8 596.7 696.7 572.4 699.8C546.0 703.3 535.1 715.2 536.6 739.1C537.6 754.4 538.5 755.9 548.4 759.7C550.8 760.6 555.9 762.8 559.7 764.7C574.2 771.7 586.4 773.8 602.2 772.2Z"/></symbol>
+ <symbol id="logo" viewBox="118 0 780 830"><use href="#linea"/><path fill="#4a3222" fill-rule="evenodd" d="M230.5 349.0C222.4 347.5 218.7 347.0 214.7 347.0C211.8 347.0 209.6 346.7 205.8 346.0C203.0 345.4 199.7 345.0 198.3 345.0C196.9 345.0 193.6 344.5 190.8 344.0C188.1 343.4 185.2 343.0 184.3 343.0C183.5 343.0 180.6 342.5 177.8 342.0C174.6 341.4 171.8 341.0 169.9 341.0C168.1 341.0 165.0 340.6 161.6 340.0C158.6 339.4 155.4 338.8 154.4 338.6C150.6 337.9 149.4 335.5 150.3 330.4C150.5 329.3 150.8 327.3 151.0 325.8C151.2 324.4 151.6 321.9 151.9 320.3C152.1 318.8 152.5 316.4 152.7 315.0C153.3 309.3 155.1 301.9 156.7 297.6C159.0 291.9 160.3 289.8 164.9 284.7C172.5 276.3 195.6 277.0 205.5 286.0C211.8 291.8 213.7 297.6 213.7 311.6C213.7 326.6 213.7 326.6 221.9 328.1C230.0 329.6 232.2 330.0 233.1 330.0C233.6 330.0 235.3 330.2 236.9 330.5C244.9 332.0 245.4 332.8 244.0 342.9C242.9 350.1 240.9 351.0 230.5 349.0ZM780.4 329.8C779.3 329.1 776.0 317.6 776.0 314.6C776.0 311.9 776.9 310.7 784.6 302.8C788.6 298.8 792.5 294.7 793.2 293.8C793.9 292.9 796.0 290.6 797.9 288.7C801.5 284.9 801.8 284.5 802.2 281.7C803.1 274.9 800.8 273.1 793.4 274.5C789.9 275.2 776.5 278.5 775.1 279.0C772.9 279.9 768.7 280.3 767.5 279.9C766.1 279.3 766.0 279.0 764.0 272.7C761.0 263.4 761.1 263.3 775.7 259.5C778.1 258.9 780.8 258.1 781.5 257.9C782.3 257.6 784.5 257.1 786.5 256.7C788.4 256.3 791.2 255.6 792.6 255.2C794.0 254.7 796.4 254.1 798.0 253.7C799.6 253.4 803.5 252.4 806.8 251.5C810.1 250.6 814.6 249.5 816.8 249.0C821.6 247.9 833.3 245.0 837.5 243.9C848.7 240.9 852.2 241.8 853.2 248.0C853.3 248.8 854.2 252.0 855.2 255.2C857.7 263.3 859.3 268.9 860.9 275.8C864.3 291.0 856.5 303.9 841.9 307.0C832.0 309.2 826.8 307.9 818.1 301.3C813.7 297.9 811.7 298.4 806.7 304.3C805.5 305.7 803.4 308.0 802.0 309.5C800.6 311.0 799.0 312.8 798.5 313.5C798.0 314.2 795.7 316.7 793.5 319.0C791.3 321.3 789.0 323.8 788.5 324.5C785.2 329.1 782.2 331.1 780.4 329.8ZM195.3 323.1C198.1 321.0 198.6 311.7 196.2 306.9C192.4 299.2 182.5 295.9 175.1 299.8C169.0 303.0 166.6 317.3 171.6 320.6C172.9 321.4 173.0 321.4 185.7 323.5C189.7 324.1 194.1 323.9 195.3 323.1ZM835.2 289.1C842.5 287.3 845.5 280.7 843.6 271.1C842.0 263.6 840.2 262.5 833.1 264.7C831.9 265.1 829.5 265.7 827.9 266.0C819.2 267.8 817.1 270.2 818.9 276.6C821.6 286.6 827.4 291.1 835.2 289.1ZM248.8 278.3C247.4 277.8 244.9 276.9 243.4 276.2C241.9 275.5 240.6 275.0 240.4 275.0C239.8 275.0 231.1 271.8 227.5 270.2C225.7 269.4 222.7 268.2 220.8 267.5C219.0 266.8 216.2 265.7 214.7 265.1C213.1 264.4 210.5 263.4 208.8 262.8C203.0 260.6 198.1 258.6 196.0 257.5C194.8 256.9 192.6 256.0 191.0 255.4C186.6 253.8 174.1 248.7 173.3 248.2C170.6 246.3 171.0 241.2 174.4 234.5C174.8 233.8 175.6 231.8 176.2 230.0C176.9 228.3 177.8 226.0 178.4 225.0C178.9 224.0 180.2 221.1 181.2 218.7C182.2 216.2 183.6 213.3 184.2 212.2C184.9 211.1 185.7 209.5 186.0 208.7C189.5 199.9 191.1 198.7 195.9 201.0C203.2 204.4 203.6 206.0 199.6 214.0C190.8 231.7 191.2 234.8 202.7 239.4C210.1 242.3 210.8 242.0 214.6 233.9C218.1 226.4 220.8 220.4 221.3 219.1C222.9 215.0 227.7 215.0 233.5 219.0C236.8 221.3 236.7 222.6 232.5 231.3C225.0 246.8 226.1 249.6 241.5 254.9C248.6 257.3 249.1 257.0 252.6 249.2C253.2 247.9 254.6 244.7 255.8 242.0C257.0 239.3 258.3 236.2 258.7 234.9C260.5 229.1 263.9 227.6 269.2 230.1C274.4 232.6 275.3 235.4 272.8 240.4C272.4 241.2 271.4 243.6 270.7 245.7C269.0 250.5 268.4 252.0 266.5 255.2C265.7 256.7 264.4 259.7 263.6 262.0C261.7 267.5 257.0 276.9 255.5 278.3C254.0 279.6 252.5 279.6 248.8 278.3ZM759.3 241.0C753.6 239.2 745.6 234.2 743.1 230.9C742.2 229.8 740.7 228.0 739.7 226.8C738.6 225.7 736.6 222.6 735.1 220.0C729.3 209.6 729.2 209.3 729.2 200.7C729.2 187.4 735.0 179.7 752.0 170.4C753.2 169.8 755.4 168.4 757.0 167.3C758.6 166.3 761.0 164.9 762.3 164.2C763.7 163.5 765.6 162.4 766.5 161.8C767.4 161.1 769.3 160.0 770.8 159.3C772.3 158.7 774.9 157.3 776.6 156.3C778.3 155.3 781.2 153.6 783.1 152.5C785.0 151.5 787.8 149.9 789.3 149.0C794.0 146.3 795.2 146.7 798.7 152.1C803.3 159.2 803.2 162.1 797.9 165.0C795.0 166.5 793.3 167.5 786.2 171.7C783.2 173.5 780.1 175.3 779.2 175.8C778.2 176.2 776.1 177.5 774.4 178.6C772.7 179.7 770.6 181.0 769.7 181.5C760.6 186.1 752.9 191.8 750.1 196.0C740.4 210.5 757.1 230.5 772.3 222.7C774.7 221.5 796.2 209.1 798.6 207.6C799.9 206.7 802.3 205.3 803.9 204.5C805.5 203.6 807.8 202.3 809.0 201.5C810.2 200.7 813.0 199.1 815.2 197.8C825.8 191.8 825.4 191.8 829.5 197.4C834.9 204.8 834.9 208.3 829.5 210.8C828.1 211.5 825.8 212.9 824.5 213.9C823.1 214.9 819.9 216.9 817.3 218.3C811.6 221.4 804.2 225.9 800.1 228.6C791.7 234.2 783.1 238.8 777.2 240.6C773.2 241.9 762.8 242.2 759.3 241.0ZM288.0 209.2C286.4 208.6 274.4 200.6 272.2 198.7C271.3 197.9 269.0 196.2 267.0 194.9C265.1 193.6 261.8 191.3 259.7 189.7C257.6 188.1 254.0 185.6 251.8 184.1C249.6 182.5 246.2 180.1 244.2 178.7C229.6 168.2 228.5 167.9 223.0 174.7C221.9 176.0 219.9 178.5 218.7 180.1C214.1 185.7 212.3 186.4 208.3 183.8C202.5 180.0 202.3 176.6 207.5 170.8C208.4 169.7 211.1 166.3 213.4 163.3C218.3 156.8 220.6 153.9 222.8 151.4C223.8 150.3 225.6 148.0 227.0 146.2C228.4 144.3 230.2 142.1 231.0 141.1C231.9 140.2 233.3 138.3 234.2 137.0C240.6 127.0 245.2 125.0 250.6 130.1C254.4 133.6 254.4 135.5 250.6 139.5C244.8 145.8 242.7 151.3 244.8 154.8C245.8 156.5 247.2 157.7 252.5 161.3C254.7 162.8 258.1 165.1 260.0 166.5C261.9 167.9 264.8 169.9 266.3 170.9C267.9 171.9 270.6 173.8 272.3 175.2C274.1 176.5 277.1 178.6 279.1 179.9C281.0 181.3 283.1 182.8 283.7 183.3C285.5 184.8 290.3 188.4 292.7 190.0C299.9 194.9 301.5 197.9 298.7 201.9C294.3 208.3 291.1 210.4 288.0 209.2ZM697.7 170.5C695.9 169.9 692.9 168.6 691.1 167.6C689.3 166.7 686.5 165.2 684.9 164.4C683.0 163.4 681.1 162.1 679.7 160.8C678.5 159.7 676.6 158.1 675.5 157.3C658.2 144.0 657.6 119.4 674.2 101.4C675.3 100.2 677.1 98.1 678.1 96.7C680.2 94.1 684.8 90.5 688.9 88.3C690.1 87.6 692.2 86.4 693.5 85.7C699.7 82.2 709.5 80.9 716.5 82.7C718.3 83.2 720.4 83.7 721.1 83.8C723.6 84.3 728.9 86.6 732.4 88.9C734.4 90.1 737.0 91.8 738.2 92.5C739.4 93.2 740.9 94.3 741.4 94.9C746.9 100.1 752.2 106.8 754.4 111.2C757.2 116.8 757.5 129.3 755.0 135.7C753.7 139.0 750.7 144.6 749.4 146.0C748.7 146.8 747.5 148.4 746.7 149.6C745.9 150.7 745.0 151.9 744.6 152.1C744.2 152.3 743.1 153.5 742.2 154.7C741.2 156.0 739.6 157.6 738.6 158.4C737.6 159.2 736.0 160.6 735.0 161.5C731.1 165.0 725.1 168.4 718.5 170.7C714.1 172.3 702.7 172.1 697.7 170.5ZM709.9 153.6C721.3 150.0 733.6 136.5 736.5 124.4C738.3 116.8 737.0 112.1 731.2 106.3C726.1 101.0 723.4 99.6 715.8 98.5C707.5 97.3 696.4 104.4 687.4 116.8C681.5 124.8 679.8 137.0 683.8 142.5C691.7 153.5 699.7 156.9 709.9 153.6ZM344.8 144.5C344.7 144.4 343.3 144.1 341.8 143.7C334.6 141.8 321.6 131.7 317.1 124.5C316.3 123.2 314.6 120.6 313.4 118.7C311.1 115.0 308.8 110.1 307.7 106.4C306.7 103.2 306.7 89.1 307.7 85.9C310.2 77.7 317.4 68.2 324.7 63.2C326.0 62.3 327.8 61.1 328.6 60.4C332.9 57.0 348.1 50.9 352.7 50.9C356.8 50.8 359.5 54.7 358.8 59.5C358.3 62.8 357.7 63.2 347.0 66.6C332.4 71.3 326.0 79.7 326.0 93.8C326.0 104.1 336.6 120.8 346.2 125.8C355.0 130.3 364.1 129.1 373.1 122.3C378.2 118.5 378.4 117.7 375.0 111.0C370.5 102.0 368.2 101.0 360.7 104.6C355.1 107.3 354.4 107.3 351.5 104.6C345.5 99.1 347.0 96.5 360.6 88.7C362.6 87.5 366.3 85.3 368.7 83.9C376.3 79.5 378.0 80.1 383.2 88.5C384.3 90.1 387.5 95.1 390.4 99.4C398.5 111.5 400.7 116.6 399.1 119.0C398.3 120.1 392.9 125.2 391.0 126.7C390.2 127.3 388.6 128.6 387.6 129.6C386.5 130.5 385.1 131.6 384.4 132.0C383.7 132.3 382.3 133.3 381.2 134.1C372.8 140.3 359.8 144.7 349.6 144.6C347.2 144.6 345.0 144.6 344.8 144.5ZM635.7 127.7C631.4 126.2 629.1 125.1 628.7 124.4C627.5 122.1 629.5 113.6 633.5 103.2C635.2 99.0 637.2 93.5 637.9 91.2C639.3 86.4 642.1 78.2 642.9 76.2C645.0 71.1 643.0 69.0 639.1 72.3C636.2 74.7 630.5 81.7 626.0 88.3C625.2 89.5 623.8 91.4 622.9 92.5C621.9 93.7 620.2 95.8 619.0 97.3C617.0 99.9 615.8 101.4 611.4 106.8C610.4 108.0 609.1 109.7 608.4 110.6C604.0 116.4 603.2 116.7 595.8 114.7C586.3 112.1 587.2 115.5 587.0 82.0C586.8 52.9 586.8 53.3 585.4 53.3C584.0 53.3 581.8 56.4 581.2 59.3C581.0 60.0 580.5 61.6 580.0 62.9C579.4 64.2 578.6 66.7 578.2 68.4C577.7 70.1 576.8 72.8 576.2 74.4C575.5 76.0 574.7 78.5 574.2 80.0C571.9 88.0 568.3 97.6 566.7 100.0C565.0 102.7 560.4 104.0 557.5 102.7C554.2 101.2 550.9 100.7 545.2 100.7C542.2 100.7 539.2 100.5 538.3 100.3C537.5 100.1 535.8 99.8 534.6 99.7C531.2 99.3 529.4 96.9 526.7 89.3C523.7 80.7 523.5 80.6 505.4 80.7C489.4 80.9 489.9 80.7 487.8 87.1C483.7 100.1 482.4 101.6 475.5 101.7C471.1 101.7 466.3 102.5 461.9 104.2C460.2 104.8 457.9 105.4 456.8 105.7C454.4 106.2 440.6 110.1 438.8 110.8C438.1 111.1 436.5 111.5 435.3 111.8C434.1 112.0 432.0 112.6 430.5 113.0C413.5 117.4 413.9 117.6 410.2 104.8C409.6 102.6 408.7 100.1 408.3 99.2C408.0 98.3 407.1 95.5 406.5 93.0C405.9 90.5 404.5 86.0 403.5 83.0C402.5 80.0 401.2 75.7 400.6 73.5C400.1 71.3 399.0 67.6 398.3 65.3C397.6 63.0 396.6 59.6 396.0 57.7C395.5 55.7 394.6 52.6 394.1 50.7C393.5 48.7 393.0 46.6 392.8 45.8C392.7 45.1 392.2 43.2 391.8 41.7C390.1 36.0 391.2 34.2 397.7 32.2C407.1 29.3 409.3 31.5 413.3 48.3C413.7 49.9 415.1 54.7 416.5 59.0C417.8 63.3 419.9 69.8 421.0 73.5C428.7 98.6 429.5 99.7 437.6 96.9C440.5 95.8 447.2 94.0 451.3 93.0C467.9 89.3 467.9 89.4 471.8 76.5C472.9 73.1 477.9 58.6 481.6 48.2C483.5 42.9 485.5 37.9 487.0 34.6C487.5 33.4 488.3 31.2 488.7 29.8C492.2 16.5 493.2 15.7 506.0 15.7C517.0 15.7 518.6 16.9 522.3 28.2C522.7 29.4 523.7 31.8 524.3 33.3C527.4 40.2 528.1 42.1 529.5 45.7C530.3 47.8 531.1 50.0 531.4 50.5C532.2 51.9 536.2 61.9 537.4 65.3C537.9 66.9 538.7 68.6 539.0 69.2C539.3 69.7 540.3 72.2 541.2 74.7C542.0 77.1 543.1 79.8 543.5 80.7C543.9 81.5 544.8 83.7 545.5 85.7C547.9 92.5 550.1 94.5 551.8 91.3C552.8 89.3 562.5 62.9 564.0 57.8C564.9 54.8 566.3 50.8 567.4 47.8C568.0 46.4 569.0 43.5 569.7 41.4C570.4 39.3 571.4 36.9 571.8 36.0C572.2 35.2 573.5 31.9 574.5 28.8C577.7 19.5 578.4 19.2 588.0 22.1C590.8 23.0 594.4 24.1 595.9 24.6C599.6 25.7 601.5 27.0 602.3 28.8C603.2 30.7 603.3 51.8 602.5 56.1C601.8 60.0 601.8 85.3 602.5 88.2C603.6 92.3 605.1 92.5 608.1 88.7C609.0 87.5 610.7 85.5 611.8 84.3C615.1 80.6 618.1 77.1 619.8 74.5C620.7 73.2 622.2 71.2 623.1 70.1C624.1 69.0 625.8 66.8 627.0 65.3C628.2 63.8 630.1 61.5 631.2 60.2C633.2 57.9 635.8 54.6 637.7 52.2C638.3 51.4 639.7 49.6 640.9 48.2C646.2 42.0 646.9 41.7 653.3 44.2C654.9 44.8 657.1 45.4 658.3 45.7C664.8 46.8 669.7 49.7 669.7 52.4C669.7 53.0 669.0 55.2 668.3 57.3C666.6 62.2 663.3 72.1 662.3 75.3C661.9 76.7 660.9 79.6 660.2 81.7C659.4 83.8 657.9 88.0 657.0 91.0C656.0 94.0 654.7 97.6 654.1 98.9C653.5 100.2 652.4 103.3 651.6 105.8C650.9 108.4 650.0 111.0 649.7 111.6C649.5 112.3 648.8 114.4 648.2 116.3C644.5 128.1 642.4 130.0 635.7 127.7ZM514.9 66.0C517.3 64.6 517.0 60.8 513.9 51.9C508.1 35.6 508.1 35.7 506.9 34.9C504.9 33.4 503.4 34.8 502.0 39.5C501.4 41.3 500.5 44.1 500.0 45.7C496.5 56.0 496.0 64.3 498.8 66.0C500.4 67.0 513.3 67.0 514.9 66.0Z"/></symbol>
+ <symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24"><path d="M12 1.5c-4.4 0-8 3.5-8 7.9 0 5.7 8 13.1 8 13.1s8-7.4 8-13.1c0-4.4-3.6-7.9-8-7.9zm0 10.9a3 3 0 110-6 3 3 0 010 6z"/></symbol>
+ <symbol id="huella" viewBox="0 0 40 36"><ellipse cx="20" cy="26" rx="10.5" ry="8.5"/><ellipse cx="5" cy="15" rx="4" ry="6" transform="rotate(-25 5 15)"/><ellipse cx="14.5" cy="7.5" rx="4.2" ry="6.6"/><ellipse cx="25.500" cy="7.500" rx="4.2" ry="6.6"/><ellipse cx="35" cy="15" rx="4" ry="6" transform="rotate(25 35 15)"/></symbol>
+</svg>
+
+<header class="tapa" id="inicio">
+ <svg class="esquina" viewBox="0 0 400 300" aria-hidden="true"><path d="M0 0c18 78 74 92 150 92 92 0 122 44 142 106 14 46 46 78 108 84V0z"/></svg>
+ <div class="caja">
+  <div class="barra">
+   <a class="marca" href="#inicio"><svg aria-hidden="true"><use href="#dibujo"/></svg>Pet Glamour</a>
+   <nav aria-label="Secciones"><a href="#servicios">Servicios</a> <a href="#tienda">Tienda</a> <a href="#llegar">Cómo llegar</a></nav>
+   <a class="wa" href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20Quiero%20hacerles%20una%20pregunta." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Escríbenos</a>
+  </div>
+  <div class="hero">
+   <div>
+    <p class="cinta">Peluquería y tienda de mascotas</p>
+    <h1>¡Tu amigo en las mejores manos!</h1>
+    <p class="lema">Bibi baña, corta y peina perros y gatos en el barrio El Salvador, en Medellín. Y lo de la tienda te llega con domicilio gratis.</p>
+    <a class="boton" id="pedir" href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20Quiero%20pedir%20una%20cita%20para%20mi%20mascota.%20%C2%BFQu%C3%A9%20d%C3%ADa%20tienes%3F" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Pedir cita por WhatsApp</a>
+    <a class="sitio" href="#llegar"><svg class="ico" aria-hidden="true"><use href="#pin"/></svg>Cra 35a # 39a-13, El Salvador</a>
+   </div>
+   <figure class="espejo">
+    <div class="luna"><div class="vidrio">
+     <img src="img/princesa-despues.webp" width="636" height="700" alt="Princesa después: el pelo parejo, la cara despejada y un moño rosado">
+     <img class="antes" src="img/princesa-antes.webp" width="636" height="700" alt="Princesa antes: el pelo largo y enredado le tapa los ojos">
+     <span class="rotulo a">Así llegó</span><span class="rotulo d">Así salió</span>
+     <span class="peine" aria-hidden="true"><svg viewBox="0 0 90 320"><g fill="#fff" stroke="#24103a" stroke-width="5" stroke-linejoin="round"><path d="M58 6h12c9 0 14 6 14 15v278c0 9-5 15-14 15H58z"/><path d="M58 24H12c-8 0-8-9 0-9h46zM58 44H12c-8 0-8-9 0-9h46zM58 64H12c-8 0-8-9 0-9h46zM58 84H12c-8 0-8-9 0-9h46zM58 104H12c-8 0-8-9 0-9h46zM58 124H12c-8 0-8-9 0-9h46zM58 144H12c-8 0-8-9 0-9h46zM58 164H12c-8 0-8-9 0-9h46zM58 184H12c-8 0-8-9 0-9h46zM58 204H12c-8 0-8-9 0-9h46zM58 224H12c-8 0-8-9 0-9h46zM58 244H12c-8 0-8-9 0-9h46zM58 264H12c-8 0-8-9 0-9h46zM58 284H12c-8 0-8-9 0-9h46zM58 304H12c-8 0-8-9 0-9h46z"/></g></svg></span>
+     <input type="range" min="3" max="97" value="46" aria-label="Desliza el peine para comparar el antes y el después de Princesa">
+    </div>
+    <svg class="marco" viewBox="-42 -45 720 784" preserveAspectRatio="none" aria-hidden="true"><g fill="none"><path stroke="#5b2a86" stroke-width="42" d="M-19 670V318A337 337 0 0 1 655 318V670Q655 719 606 719H30Q-19 719-19 670Z"/><g stroke="#fff4cf" stroke-width="17" stroke-linecap="round" style="filter:drop-shadow(0 0 7px #ffe08a)"><path class="foco" pathLength="50" stroke-dasharray="0 2" d="M-19 670V318A337 337 0 0 1 655 318V670Q655 719 606 719H30Q-19 719-19 670Z"/><path class="foco b" pathLength="50" stroke-dasharray="0 2" stroke-dashoffset="-1" d="M-19 670V318A337 337 0 0 1 655 318V670Q655 719 606 719H30Q-19 719-19 670Z"/></g></g></svg></div>
+    <figcaption>Desliza el peine y mira cómo salió Princesa.</figcaption>
+   </figure>
+  </div>
+ </div>
+ <svg class="ola" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 62c210 52 430 46 700 6s520-52 740 4v28H0z"/></svg>
+</header>
+
+<main>
+<section class="servicios" id="servicios">
+ <div class="caja">
+  <div class="lado">
+   <h2>Servicios y precios</h2>
+   <p class="intro">Toca el que necesites y se abre el WhatsApp de Bibi con el mensaje ya escrito.</p>
+  </div>
+  <div>
+   <ul class="tablero">
+    <li class="precio"><a href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20Quiero%20una%20cita%20de%20ba%C3%B1o%20para%20mi%20mascota.%20%C2%BFQu%C3%A9%20d%C3%ADa%20tienes%3F" target="_blank" rel="noopener"><b>Baño</b><small>Para perros y gatos.</small><strong>$60.000</strong></a></li>
+    <li><a href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20%C2%BFCu%C3%A1nto%20cuesta%20el%20corte%20para%20mi%20mascota%3F" target="_blank" rel="noopener"><b>Cortes y peinados</b><small>De última tendencia, según la raza y el pelo.</small><strong>Preguntar</strong></a></li>
+    <li><a href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20%C2%BFCu%C3%A1nto%20cuesta%20el%20ba%C3%B1o%20medicado%20para%20mi%20mascota%3F" target="_blank" rel="noopener"><b>Baño medicado</b><small>Para pieles que necesitan un cuidado especial.</small><strong>Preguntar</strong></a></li>
+    <li><a href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20%C2%BFCu%C3%A1nto%20cuesta%20el%20ba%C3%B1o%20antipulgas%20para%20mi%20mascota%3F" target="_blank" rel="noopener"><b>Baño antipulgas</b><small>Cuando ya se está rascando más de la cuenta.</small><strong>Preguntar</strong></a></li>
+    <li><a href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20%C2%BFCu%C3%A1nto%20cuesta%20el%20ba%C3%B1o%20matizante%20para%20mi%20mascota%3F" target="_blank" rel="noopener"><b>Baño matizante</b><small>Le devuelve el brillo al color del pelo.</small><strong>Preguntar</strong></a></li>
+   </ul>
+   <p class="nota">El precio de los demás servicios lo da Bibi según la raza y el tamaño.</p>
+  </div>
+ </div>
+ <div class="huellas" aria-hidden="true"><svg style="--i:0"><use href="#huella"/></svg><svg style="--i:1"><use href="#huella"/></svg><svg style="--i:2"><use href="#huella"/></svg><svg style="--i:3"><use href="#huella"/></svg><svg style="--i:4"><use href="#huella"/></svg><svg style="--i:5"><use href="#huella"/></svg><svg style="--i:6"><use href="#huella"/></svg><svg style="--i:7"><use href="#huella"/></svg><svg style="--i:8"><use href="#huella"/></svg><svg style="--i:9"><use href="#huella"/></svg><svg style="--i:10"><use href="#huella"/></svg></div>
+</section>
+
+<section class="cita" id="cita">
+ <div class="caja">
+  <form name="cita">
+   <h2>Pide tu cita en un minuto</h2>
+   <p class="intro">Cuéntanos quién viene y te armamos el mensaje. Tú solo lo envías.</p>
+   <label class="campo"><span>¿Cómo se llama?</span><input name="nombre" maxlength="30" autocomplete="off" placeholder="Por ejemplo, Princesa"></label>
+   <fieldset><legend>¿Es perro o gato?</legend><div class="fichas"><label><input type="radio" name="es" value="perro" checked><span>Perro</span></label><label><input type="radio" name="es" value="gato"><span>Gato</span></label></div></fieldset>
+   <fieldset><legend>¿De qué tamaño?</legend><div class="fichas"><label><input type="radio" name="tam" value="pequeño" checked><span>Pequeño</span></label><label><input type="radio" name="tam" value="mediano"><span>Mediano</span></label><label><input type="radio" name="tam" value="grande"><span>Grande</span></label></div></fieldset>
+   <fieldset><legend>¿Qué necesita?</legend><div class="fichas"><label><input type="radio" name="que" value="baño y corte" checked><span>Baño y corte</span></label><label><input type="radio" name="que" value="baño"><span>Solo baño</span></label><label><input type="radio" name="que" value="baño medicado"><span>Baño medicado</span></label><label><input type="radio" name="que" value="baño antipulgas"><span>Baño antipulgas</span></label><label><input type="radio" name="que" value="baño matizante"><span>Baño matizante</span></label></div></fieldset>
+  </form>
+  <div class="chat">
+   <header><svg aria-hidden="true"><use href="#dibujo"/></svg>Bibi · Pet Glamour</header>
+   <div class="hilo"><p class="burbuja" id="mensaje" aria-live="polite">Hola Bibi, los vi en la página web. Quiero una cita de baño y corte para mi perro pequeño. ¿Qué día tienes?</p></div>
+   <a class="boton" id="enviar" href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20Quiero%20una%20cita%20de%20ba%C3%B1o%20y%20corte%20para%20mi%20perro%20peque%C3%B1o.%20%C2%BFQu%C3%A9%20d%C3%ADa%20tienes%3F" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Enviar por WhatsApp</a>
+  </div>
+ </div>
+</section>
+
+<section class="tienda" id="tienda">
+ <svg class="toldo" aria-hidden="true"><defs><pattern id="tela" width="104" height="74" patternUnits="userSpaceOnUse"><path d="M0 0h52v46a26 26 0 0 1-52 0z" fill="#1a9c90"/><path d="M52 0h52v46a26 26 0 0 1-52 0z" fill="#fff"/></pattern></defs><rect width="100%" height="74" fill="url(#tela)"/></svg>
+ <div class="caja cabeza">
+  <div>
+   <h2>La tienda</h2>
+   <ul class="pasillos">
+    <li><a href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20%C2%BFQu%C3%A9%20cuido%20a%20granel%20tienen%20y%20a%20qu%C3%A9%20precio%3F" target="_blank" rel="noopener">Cuido a granel</a></li>
+    <li><a href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20Busco%20un%20accesorio%20para%20mi%20mascota." target="_blank" rel="noopener">Accesorios</a></li>
+    <li><a href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20%C2%BFQu%C3%A9%20juguetes%20tienen%3F" target="_blank" rel="noopener">Juguetería</a></li>
+    <li><a href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20Quiero%20preguntar%20por%20un%20medicamento%20para%20mi%20mascota." target="_blank" rel="noopener">Medicamentos</a></li>
+   </ul>
+  </div>
+  <p class="gratis">Domicilio gratis</p>
+ </div>
+ <ul class="repisa" tabindex="0" aria-label="Productos de la tienda">
+  <li><a href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20%C2%BFTienen%20juguetes%20Kong%3F%20%C2%BFQu%C3%A9%20precio%20tienen%3F" target="_blank" rel="noopener"><img src="img/kong.webp" width="460" height="460" loading="lazy" alt="Juguetes Kong"><b>Juguetes Kong</b><span>Preguntar</span></a></li>
+  <li><a href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20%C2%BFTienen%20collares%20y%20correas%3F%20%C2%BFQu%C3%A9%20precio%20tienen%3F" target="_blank" rel="noopener"><img src="img/collares.webp" width="460" height="460" loading="lazy" alt="Collares y correas"><b>Collares y correas</b><span>Preguntar</span></a></li>
+  <li><a href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20%C2%BFTienen%20platos%20con%20tapete%3F%20%C2%BFQu%C3%A9%20precio%20tienen%3F" target="_blank" rel="noopener"><img src="img/platos.webp" width="460" height="460" loading="lazy" alt="Platos con tapete"><b>Platos con tapete</b><span>Preguntar</span></a></li>
+  <li><a href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20%C2%BFTienen%20correas%20retr%C3%A1ctiles%3F%20%C2%BFQu%C3%A9%20precio%20tienen%3F" target="_blank" rel="noopener"><img src="img/correas.webp" width="460" height="460" loading="lazy" alt="Correas retráctiles"><b>Correas retráctiles</b><span>Preguntar</span></a></li>
+  <li><a href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20%C2%BFTienen%20huesos%20para%20masticar%3F%20%C2%BFQu%C3%A9%20precio%20tienen%3F" target="_blank" rel="noopener"><img src="img/huesos.webp" width="460" height="460" loading="lazy" alt="Huesos para masticar"><b>Huesos para masticar</b><span>Preguntar</span></a></li>
+  <li><a href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20%C2%BFTienen%20plato%20para%20comer%20despacio%3F%20%C2%BFQu%C3%A9%20precio%20tienen%3F" target="_blank" rel="noopener"><img src="img/plato-lento.webp" width="460" height="460" loading="lazy" alt="Plato para comer despacio"><b>Plato para comer despacio</b><span>Preguntar</span></a></li>
+  <li><a href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20%C2%BFTienen%20platos%20elevados%3F%20%C2%BFQu%C3%A9%20precio%20tienen%3F" target="_blank" rel="noopener"><img src="img/elevados.webp" width="460" height="460" loading="lazy" alt="Platos elevados"><b>Platos elevados</b><span>Preguntar</span></a></li>
+  <li><a href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20%C2%BFTienen%20tapete%20para%20lamer%3F%20%C2%BFQu%C3%A9%20precio%20tienen%3F" target="_blank" rel="noopener"><img src="img/tapete.webp" width="460" height="460" loading="lazy" alt="Tapete para lamer"><b>Tapete para lamer</b><span>Preguntar</span></a></li>
+  <li><a href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20%C2%BFTienen%20corta%C3%BA%C3%B1as%3F%20%C2%BFQu%C3%A9%20precio%20tienen%3F" target="_blank" rel="noopener"><img src="img/cortaunas.webp" width="460" height="460" loading="lazy" alt="Cortaúñas"><b>Cortaúñas</b><span>Preguntar</span></a></li>
+ </ul>
+</section>
+
+<section class="dudas">
+ <div class="caja">
+  <h2>Antes de escribirnos</h2>
+  <div>
+   <details open><summary>¿Atienden gatos?</summary><p>Sí. Bibi atiende perros y gatos.</p></details>
+   <details><summary>¿Cómo pido una cita?</summary><p>Por WhatsApp, al 323 805 2522. Dinos la raza, el tamaño y qué necesita, y Bibi te dice qué día tiene.</p></details>
+   <details><summary>¿Cuánto cuesta?</summary><p>El baño cuesta $60.000. Para cortes y baños especiales el precio depende de la raza y el tamaño: escríbenos y te lo decimos.</p></details>
+   <details><summary>¿El domicilio tiene costo?</summary><p>No, el domicilio es gratis. Escríbenos qué necesitas y tu dirección.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="llegar" id="llegar">
+ <div class="caja">
+  <div>
+   <h2>Cómo llegar</h2>
+   <p class="direccion">Cra 35a # 39a-13<br>El Salvador, Medellín</p>
+   <dl><div><dt>Horario</dt><dd>Por confirmar</dd></div><div><dt>WhatsApp</dt><dd>323 805 2522</dd></div></dl>
+   <a class="boton" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cra%2035a%20%2339a-13%2C%20El%20Salvador%2C%20Medell%C3%ADn" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#pin"/></svg>Abrir la ruta en el mapa</a>
+  </div>
+  <div class="mapa"><iframe title="Mapa de la Cra 35a # 39a-13, El Salvador, Medellín" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Cra%2035a%20%2339a-13%2C%20El%20Salvador%2C%20Medell%C3%ADn&amp;z=17&amp;output=embed"></iframe></div>
+ </div>
+</section>
+</main>
+
+<footer class="cierre">
+ <svg class="ola" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 62c210 52 430 46 700 6s520-52 740 4v28H0z"/></svg>
+ <div class="caja">
+  <p class="pregunta">¿Ya le toca baño?</p>
+  <a class="boton" href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20A%20mi%20mascota%20ya%20le%20toca%20ba%C3%B1o.%20%C2%BFQu%C3%A9%20d%C3%ADa%20tienes%3F" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Pedir cita por WhatsApp</a>
+  <svg class="sello" role="img" aria-label="Logo de Pet Glamour"><use href="#logo"/></svg>
+  <p class="redes"><a href="https://www.instagram.com/petglamour18/" target="_blank" rel="noopener">Instagram @petglamour18</a> <a href="https://www.tiktok.com/@petglamourgrooming" target="_blank" rel="noopener">TikTok @petglamourgrooming</a></p>
+  <p class="credito">Página hecha por ALS DevStudio</p>
+ </div>
+</footer>
+<a class="boton flota" aria-label="Pedir cita por WhatsApp" href="https://wa.me/573238052522?text=Hola%20Bibi%2C%20los%20vi%20en%20la%20p%C3%A1gina%20web.%20Quiero%20pedir%20una%20cita%20para%20mi%20mascota.%20%C2%BFQu%C3%A9%20d%C3%ADa%20tienes%3F" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg></a>
+
+<script>
+const vidrio=document.querySelector('.vidrio'),peine=vidrio.querySelector('input')
+peine.addEventListener('input',()=>{vidrio.style.animation='none';vidrio.style.setProperty('--x',peine.value+'%')})
+
+const cita=document.forms.cita,mensaje=document.getElementById('mensaje'),enviar=document.getElementById('enviar')
+const armar=()=>{
+ const d=new FormData(cita),n=d.get('nombre').trim(),quien=d.get('es')+' '+d.get('tam')
+ const t=`Hola Bibi, los vi en la página web. Quiero una cita de ${d.get('que')} para ${n?`${n} (${quien})`:`mi ${quien}`}. ¿Qué día tienes?`
+ mensaje.textContent=t
+ enviar.href=enviar.href.split('?')[0]+'?text='+encodeURIComponent(t)
+}
+cita.addEventListener('input',armar)
+cita.addEventListener('submit',e=>{e.preventDefault();enviar.click()})
+armar()
+
+// el botón flotante sale cuando no hay otro botón de cita a la vista
+const vistos=new Set,ojo=new IntersectionObserver(es=>{es.forEach(e=>vistos[e.isIntersecting?'add':'delete'](e.target));document.body.classList.toggle('bajo',!vistos.size)})
+;['#pedir','.tablero','#cita','.cierre'].forEach(s=>ojo.observe(document.querySelector(s)))
+</script>
+</body>
+</html>
