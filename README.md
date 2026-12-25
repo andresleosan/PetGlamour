@@ -11,6 +11,7 @@ Hecha por ALS DevStudio.
 public/
   index.html   la página: textos, estilos y el formulario de citas
   img/         fotos (antes y después, productos)
+  vista-previa.jpg   la imagen que sale al compartir el enlace
   fonts/       Lobster, Montserrat y Figtree (licencia SIL Open Font)
 ```
 
@@ -33,5 +34,5 @@ Todo está en `public/index.html`:
 
 ## Publicar
 
-La carpeta que se publica es `public/`, sin comando de compilación.
+Cloudflare Pages publica la carpeta `public/` en https://petglamour.pages.dev cada vez que se sube un cambio a la rama `main`. No hay que compilar nada.
 Mientras sea una demo lleva `noindex` para que no salga en Google; hay que quitar esa línea cuando la tienda la apruebe.
